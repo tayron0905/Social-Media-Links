@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10111a">
+  <title>Social Media Links</title>
+  <meta name="description" content="Alle meine Social-Media-Links an einem Ort.">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 55px 20px;
+      background: radial-gradient(circle at top, #252943, #10111a 55%);
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .container { max-width: 620px; margin: auto; }
+    header { text-align: center; margin-bottom: 38px; }
+    .avatar {
+      width: 95px; height: 95px; margin: 0 auto 22px;
+      border-radius: 50%; display: grid; place-items: center;
+      background: linear-gradient(135deg, #7657ff, #c44bff);
+      font-size: 38px; font-weight: bold;
+      box-shadow: 0 0 40px #875aff55;
+    }
+    h1 { font-size: 34px; margin: 0 0 12px; }
+    header p { color: #aaaec2; margin: 0; }
+    .links { display: grid; gap: 13px; }
+    .social {
+      display: flex; align-items: center; gap: 16px;
+      padding: 19px 21px; border-radius: 17px;
+      color: white; text-decoration: none;
+      background: #ffffff0b; border: 1px solid #ffffff16;
+      transition: .2s;
+    }
+    .social:hover {
+      transform: translateY(-3px);
+      background: #ffffff16;
+      border-color: #9c7aff88;
+    }
+    .symbol {
+      width: 43px; height: 43px; display: grid;
+      place-items: center; border-radius: 13px;
+      background: #ffffff12; font-size: 21px;
+    }
+    .social strong { display: block; font-size: 16px; }
+    .social small { display: block; color: #9da2b8; margin-top: 5px; }
+    .contact {
+      margin-top: 48px; padding: 28px;
+      border: 1px solid #ffffff18; border-radius: 22px;
+      background: #ffffff09;
+    }
+    h2 { margin: 0 0 10px; font-size: 23px; }
+    .intro { color: #a7abc0; font-size: 14px; margin-bottom: 24px; }
+    label { display: block; margin: 17px 0 8px; font-size: 14px; }
+    input, textarea {
+      width: 100%; padding: 14px 15px; border-radius: 11px;
+      border: 1px solid #ffffff20; background: #11131e;
+      color: white; font: inherit; font-size: 16px;
+      outline: none;
+    }
+    input:focus, textarea:focus { border-color: #9675ff; }
+    textarea { min-height: 125px; resize: vertical; }
+    button {
+      width: 100%; margin-top: 20px; padding: 15px;
+      border: 0; border-radius: 12px;
+      background: linear-gradient(100deg, #7657ff, #b64dff);
+      color: white; font-size: 16px; font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { opacity: .9; }
+    footer { text-align: center; color: #777d94; font-size: 12px; margin-top: 30px; }
+    @media(max-width: 480px) {
+      body { padding: 38px 15px; }
+      h1 { font-size: 29px; }
+      .contact { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="avatar">S</div>
+      <h1>Social Media Links</h1>
+      <p>Alle meine Links an einem Ort.</p>
+    </header>
+
+    <section class="links">
+      <a class="social" href="https://www.instagram.com/tay._.rowdy090_/" target="_blank" rel="noopener">
+        <span class="symbol">◎</span>
+        <span><strong>Instagram</strong><small>Folge mir auf Instagram</small></span>
+      </a>
+      <a class="social" href="https://www.tiktok.com/@tay._.rowdy090_" target="_blank" rel="noopener">
+        <span class="symbol">♪</span>
+        <span><strong>TikTok</strong><small>Schau auf meinem TikTok vorbei</small></span>
+      </a>
+      <a class="social" href="https://www.snapchat.com/add/tay_rowdy0905" target="_blank" rel="noopener">
+        <span class="symbol">👻</span>
+        <span><strong>Snapchat</strong><small>Add mich auf Snapchat</small></span>
+      </a>
+      <a class="social" href="https://www.youtube.com/@tay._.rowdy090" target="_blank" rel="noopener">
+        <span class="symbol">▶</span>
+        <span><strong>YouTube</strong><small>Abonniere meinen YouTube-Kanal</small></span>
+      </a>
+    </section>
+
+    <section class="contact">
+      <h2>Kontakt</h2>
+      <p class="intro">Du möchtest mir schreiben? Ich freue mich auf deine Nachricht.</p>
+
+      <form action="/api/contact" method="POST">
+        <label for="name">Dein Name</label>
+        <input id="name" name="name" type="text" placeholder="Wie heißt du?" required>
+
+        <label for="email">Deine E-Mail</label>
+        <input id="email" name="email" type="email" placeholder="name@beispiel.de" required>
+
+        <label for="message">Deine Nachricht</label>
+        <textarea id="message" name="message" placeholder="Schreib mir etwas ..." required></textarea>
+
+        <button type="submit">Nachricht senden →</button>
+      </form>
+    </section>
+
+    <footer>© 2026 Social Media Links</footer>
+  </main>
+</body>
+</html>
