@@ -80,19 +80,39 @@
     }
 
     .symbol {
-      width: 43px;
-      height: 43px;
+      width: 46px;
+      height: 46px;
       display: grid;
       place-items: center;
       border-radius: 13px;
-      background: #ffffff12;
       flex-shrink: 0;
+      overflow: hidden;
     }
 
     .symbol img {
-      width: 25px;
-      height: 25px;
+      width: 27px;
+      height: 27px;
       display: block;
+    }
+
+    .symbol.instagram {
+      background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 55%, #fcb045 100%);
+    }
+
+    .symbol.tiktok {
+      background: #080808;
+    }
+
+    .symbol.tiktok img {
+      filter: drop-shadow(2px 0 0 #ff0050) drop-shadow(-2px -1px 0 #00f2ea);
+    }
+
+    .symbol.snapchat {
+      background: #fffc00;
+    }
+
+    .symbol.youtube {
+      background: #ff0033;
     }
 
     .social strong {
@@ -212,7 +232,7 @@
          href="https://www.instagram.com/tay._.rowdy090_/"
          target="_blank"
          rel="noopener noreferrer">
-        <span class="symbol"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram"></span>
+        <span class="symbol instagram"><img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="Instagram"></span>
         <span>
           <strong>Instagram</strong>
           <small>Folge mir auf Instagram</small>
@@ -223,7 +243,7 @@
          href="https://www.tiktok.com/@tay._.rowdy090_"
          target="_blank"
          rel="noopener noreferrer">
-        <span class="symbol"><img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok"></span>
+        <span class="symbol tiktok"><img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok"></span>
         <span>
           <strong>TikTok</strong>
           <small>Schau auf meinem TikTok vorbei</small>
@@ -234,7 +254,7 @@
          href="https://www.snapchat.com/add/tay_rowdy0905"
          target="_blank"
          rel="noopener noreferrer">
-        <span class="symbol"><img src="https://cdn.simpleicons.org/snapchat/FFFFFF" alt="Snapchat"></span>
+        <span class="symbol snapchat"><img src="https://cdn.simpleicons.org/snapchat/000000" alt="Snapchat"></span>
         <span>
           <strong>Snapchat</strong>
           <small>Add mich auf Snapchat</small>
@@ -245,7 +265,7 @@
          href="https://www.youtube.com/@tay._.rowdy090"
          target="_blank"
          rel="noopener noreferrer">
-        <span class="symbol"><img src="https://cdn.simpleicons.org/youtube/FF0033" alt="YouTube"></span>
+        <span class="symbol youtube"><img src="https://cdn.simpleicons.org/youtube/FFFFFF" alt="YouTube"></span>
         <span>
           <strong>YouTube</strong>
           <small>Abonniere meinen YouTube-Kanal</small>
