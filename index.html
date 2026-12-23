@@ -160,74 +160,6 @@
       margin-top: 5px;
     }
 
-    .contact {
-      margin-top: 48px;
-      padding: 28px;
-      border: 1px solid #ffffff18;
-      border-radius: 22px;
-      background: #ffffff09;
-    }
-
-    h2 {
-      margin: 0 0 10px;
-      font-size: 23px;
-    }
-
-    .intro {
-      color: #a7abc0;
-      font-size: 14px;
-      margin-bottom: 24px;
-      line-height: 1.6;
-    }
-
-    label {
-      display: block;
-      margin: 17px 0 8px;
-      font-size: 14px;
-    }
-
-    input,
-    textarea {
-      width: 100%;
-      padding: 14px 15px;
-      border-radius: 11px;
-      border: 1px solid #ffffff20;
-      background: #11131e;
-      color: white;
-      font: inherit;
-      font-size: 16px;
-      outline: none;
-    }
-
-    input:focus,
-    textarea:focus {
-      border-color: #9675ff;
-    }
-
-    textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    button {
-      width: 100%;
-      margin-top: 20px;
-      padding: 15px;
-      border: 0;
-      border-radius: 12px;
-      background: linear-gradient(100deg, #7657ff, #b64dff);
-      color: white;
-      font-size: 16px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: .2s;
-    }
-
-    button:hover {
-      opacity: .9;
-      transform: translateY(-2px);
-    }
-
     footer {
       text-align: center;
       color: #777d94;
@@ -244,9 +176,6 @@
         font-size: 29px;
       }
 
-      .contact {
-        padding: 22px 18px;
-      }
     }
   </style>
 </head>
@@ -341,87 +270,12 @@
 
     </section>
 
-    <section class="contact">
-
-      <h2>Kontakt</h2>
-
-      <p class="intro">
-        Du möchtest mir schreiben?
-        Ich freue mich auf deine Nachricht.
-      </p>
-
-      <form id="contactForm">
-
-        <label for="name">Dein Name</label>
-        <input
-          id="name"
-          name="name"
-          type="text"
-          placeholder="Wie heißt du?"
-          autocomplete="name"
-          required
-        >
-
-        <label for="email">Deine E-Mail</label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          placeholder="name@beispiel.de"
-          autocomplete="email"
-          required
-        >
-
-        <label for="message">Deine Nachricht</label>
-        <textarea
-          id="message"
-          name="message"
-          placeholder="Schreib mir etwas ..."
-          required
-        ></textarea>
-
-        <button type="submit">
-          Nachricht senden →
-        </button>
-
-      </form>
-
-    </section>
-
     <footer>
       © 2026 Social Media Links
     </footer>
 
   </main>
 
-  <script>
-    document.getElementById("contactForm").addEventListener("submit", function(event) {
-      event.preventDefault();
-
-      const name = document.getElementById("name").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const message = document.getElementById("message").value.trim();
-
-      if (!name || !email || !message) {
-        alert("Bitte fülle alle Felder aus.");
-        return;
-      }
-
-      const subject = encodeURIComponent(
-        "Neue Nachricht über Social Media Links"
-      );
-
-      const body = encodeURIComponent(
-        "Name: " + name +
-        "\nE-Mail: " + email +
-        "\n\nNachricht:\n" + message
-      );
-
-      window.location.href =
-        "mailto:tay_rowdy0905@icloud.com?subject=" +
-        subject + "&body=" + body;
-    });
-  </script>
 
 </body>
 </html>
