@@ -271,11 +271,14 @@
     </section>
 
     <footer>
-      © 2026 Social Media Links
+      © <span id="current-year"></span> Social Media Links
     </footer>
 
   </main>
 
 
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
