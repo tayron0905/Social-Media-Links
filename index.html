@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10111a">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/jpeg" href="/avatar.jpg">
+  <link rel="apple-touch-icon" href="/avatar.jpg">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Social Links">
   <meta name="description" content="Alle meine Social-Media-Links an einem Ort.">
@@ -154,6 +155,12 @@
       box-shadow: 0 0 18px #f4c51b33;
     }
 
+    .symbol.motorfest img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
     .symbol.anonymous {
       background: linear-gradient(135deg, #7657ff, #b64dff);
       color: #fff;
@@ -284,7 +291,7 @@
          href="https://motorfest-performance-ranking-xi.vercel.app/"
          target="_blank"
          rel="noopener noreferrer">
-        <span class="symbol motorfest" aria-label="Motorfest">🏎️</span>
+        <span class="symbol motorfest"><img src="/favicon.svg" alt="Motorfest"></span>
         <span>
           <strong>Motorfest Performance Ranking</strong>
           <small>Das Ranking und die Rennzeiten im Überblick</small>
